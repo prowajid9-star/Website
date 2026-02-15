@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Coin Task Website</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background: #f2f2f2;
+        }
+        .box {
+            background: white;
+            padding: 20px;
+            margin: 20px auto;
+            width: 300px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+        button {
+            padding: 10px 15px;
+            border: none;
+            background: green;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background: darkgreen;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Task & Coin Website</h1>
+    <h2>Your Coins: <span id="coins">0</span></h2>
+
+    <div class="box">
+        <h3>Daily Login</h3>
+        <p>Earn 10 coins</p>
+        <button onclick="addCoins(10)">Complete</button>
+    </div>
+
+    <div class="box">
+        <h3>Watch Video Task</h3>
+        <p>Earn 20 coins</p>
+        <button onclick="addCoins(20)">Complete</button>
+    </div>
+
+    <div class="box">
+        <h3>Quiz Task</h3>
+        <p>Earn 30 coins</p>
+        <button onclick="addCoins(30)">Complete</button>
+    </div>
+
+    <script>
+        let coins = 0;
+
+        function addCoins(amount) {
+            coins += amount;
+            document.getElementById("coins").innerText = coins;
+        }
+    </script>
+
+</body>
+</html>
